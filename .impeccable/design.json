@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T12:56:05+00:00",
+  "title": "Design System: Tique",
+  "extensions": {
+    "colorMeta": {
+      "hueso": {
+        "role": "neutral",
+        "displayName": "Hueso",
+        "canonical": "#F4F3F0",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#272626",
+          "#454544",
+          "#666665",
+          "#8A8987",
+          "#AEAEAC",
+          "#D2D1CE",
+          "#EFEEEB"
+        ]
+      },
+      "noche": {
+        "role": "neutral",
+        "displayName": "Noche",
+        "canonical": "#0C0C0D",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#262627",
+          "#454546",
+          "#666667",
+          "#89898A",
+          "#AEAEAE",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "grafito": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "#1A1A1C",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#262628",
+          "#454547",
+          "#666667",
+          "#89898A",
+          "#AEAEAF",
+          "#D1D1D2",
+          "#EEEEEF"
+        ]
+      },
+      "grafito80": {
+        "role": "neutral",
+        "displayName": "Grafito 80",
+        "canonical": "#464546",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#272627",
+          "#464546",
+          "#676667",
+          "#8A898A",
+          "#AEADAE",
+          "#D1D1D1",
+          "#EFEEEF"
+        ]
+      },
+      "piedra": {
+        "role": "neutral",
+        "displayName": "Piedra",
+        "canonical": "#B3B0A8",
+        "tonalRamp": [
+          "#0C0B09",
+          "#272623",
+          "#464541",
+          "#686661",
+          "#8B8982",
+          "#B1AEA6",
+          "#D3D1C9",
+          "#F1EEE8"
+        ]
+      },
+      "superficie": {
+        "role": "neutral",
+        "displayName": "Superficie",
+        "canonical": "#E4E2DE",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#272625",
+          "#464543",
+          "#676664",
+          "#8A8986",
+          "#AFAEAB",
+          "#D2D1CD",
+          "#F0EEEA"
+        ]
+      },
+      "azul": {
+        "role": "primary",
+        "displayName": "Azul acción",
+        "canonical": "#8FA8FF",
+        "tonalRamp": [
+          "#05091D",
+          "#1B2444",
+          "#35426F",
+          "#52629D",
+          "#7085CD",
+          "#90A9FF",
+          "#B5CDFF",
+          "#D5ECFF"
+        ]
+      },
+      "verde": {
+        "role": "secondary",
+        "displayName": "Verde sello",
+        "canonical": "#5BD28E",
+        "tonalRamp": [
+          "#001004",
+          "#012F18",
+          "#145231",
+          "#29774C",
+          "#3F9F69",
+          "#56C887",
+          "#83EBAB",
+          "#ABFFCD"
+        ]
+      },
+      "coral": {
+        "role": "tertiary",
+        "displayName": "Coral deuda",
+        "canonical": "#FF8A7A",
+        "tonalRamp": [
+          "#1B0302",
+          "#411712",
+          "#6C3129",
+          "#994C42",
+          "#C9695C",
+          "#FB8878",
+          "#FFB0A0",
+          "#FFD1C2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titular de portada."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titulares de sección."
+      },
+      "closing": {
+        "displayName": "Closing",
+        "purpose": "Titular de cierre, el más grande."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "«Estás dentro.» en el tique impreso."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Texto de los sellos verdes."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Entradillas en piedra sobre noche."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Preguntas del formulario, chips, botones y preguntas del FAQ."
+      },
+      "slip": {
+        "displayName": "Slip",
+        "purpose": "Líneas e importes del tique."
+      },
+      "slip-meta": {
+        "displayName": "Slip meta",
+        "purpose": "Metadatos del tique en grafito 80."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "La cifra grande («0,00 €»)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "papel-mesa",
+        "value": "filter: drop-shadow(0 24px 40px rgba(0,0,0,.55))",
+        "purpose": "Todos los tiques (papel con máscara)."
+      },
+      {
+        "name": "movil-mesa",
+        "value": "0 30px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(244,243,240,.08) inset",
+        "purpose": "Marco grafito de las capturas."
+      },
+      {
+        "name": "sello",
+        "value": "0 6px 14px rgba(12,12,13,.18)",
+        "purpose": "Sellos verdes."
+      },
+      {
+        "name": "barra-fija",
+        "value": "0 10px 30px rgba(0,0,0,.4)",
+        "purpose": "Barra «Apúntate» fija en el móvil."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva única de toda la página."
+      },
+      {
+        "name": "drop",
+        "value": ".9s, escalonado .05s / .15s / .3s",
+        "purpose": "El montón de tiques cae una vez al cargar."
+      },
+      {
+        "name": "line",
+        "value": ".5s, clip-path de izquierda a derecha, desde .95s cada .12s",
+        "purpose": "Las filas del reparto se imprimen."
+      },
+      {
+        "name": "stamp",
+        "value": ".5s, rotate(-20deg) scale(1.6) → 1",
+        "purpose": "El sello se estampa (1.45s en portada, .25s en el alta)."
+      },
+      {
+        "name": "hover-lift",
+        "value": "transform .25s, translateY(-2px)",
+        "purpose": "Botones al pasar el ratón."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: no-preference",
+        "purpose": "Todas las animaciones y el scroll suave solo sin reducción de movimiento."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "estrecho",
+        "value": "860px"
+      }
+    ],
+    "mask": {
+      "name": "zigzag",
+      "value": "conic-gradient, dientes de 9px (--edge)",
+      "purpose": "Borde rasgado superior e inferior del papel."
+    }
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "La acción principal: Apúntame, compartir, descargar.",
+      "html": "<button class=\"ds-btn\">Apúntame</button>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:0;background:var(--azul);color:var(--noche);font:600 17px/1 'Geist',sans-serif;cursor:pointer;transition:transform .25s var(--ease);} .ds-btn:hover{transform:translateY(-2px);} .ds-btn:active{transform:translateY(0);} .ds-btn:focus-visible{outline:2px solid var(--noche);outline-offset:3px;}"
+    },
+    {
+      "name": "Botón tranquilo",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Segunda acción sobre papel (Google Play tras el lanzamiento).",
+      "html": "<button class=\"ds-btn-quiet\">Descargar en Google Play</button>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-btn-quiet{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:0;background:var(--noche);color:var(--hueso);font:600 17px/1 'Geist',sans-serif;cursor:pointer;transition:transform .25s var(--ease);} .ds-btn-quiet:hover{transform:translateY(-2px);} .ds-btn-quiet:active{transform:translateY(0);} .ds-btn-quiet:focus-visible{outline:2px solid var(--azul);outline-offset:3px;}"
+    },
+    {
+      "name": "Chips de móvil",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Elección de móvil en el formulario; el elegido se rellena de azul.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\">iPhone</button><button class=\"ds-chip ds-chip-on\">Android</button><button class=\"ds-chip\">Los dos</button></div>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-chips{display:flex;gap:8px;flex-wrap:wrap;background:var(--hueso);padding:16px;} .ds-chip{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--noche);border-radius:0;background:transparent;color:var(--noche);font:600 15px 'Geist',sans-serif;cursor:pointer;transition:background-color .2s var(--ease);} .ds-chip:hover{background:var(--superficie);} .ds-chip:active{background:var(--superficie);} .ds-chip:focus-visible{outline:2px solid var(--noche);outline-offset:2px;} .ds-chip-on,.ds-chip-on:hover{background:var(--azul);}"
+    },
+    {
+      "name": "Campo de correo",
+      "kind": "input",
+      "refersTo": "input-email",
+      "description": "El correo se escribe sobre la raya del tique.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-e\">Tu correo</label><input id=\"ds-e\" class=\"ds-input\" type=\"email\" placeholder=\"tu@correo.com\"></div>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-field{background:var(--hueso);padding:16px 22px;} .ds-label{display:block;margin:0 0 10px;font:600 15px/1.3 'Geist',sans-serif;color:var(--noche);} .ds-input{width:100%;border:0;border-bottom:2px solid var(--noche);border-radius:0;background:transparent;color:var(--noche);font:500 17px/1.3 var(--mono);letter-spacing:-.01em;padding:10px 0;} .ds-input::placeholder{color:var(--grafito80);opacity:1;} .ds-input:hover{border-bottom-color:var(--noche);} .ds-input:focus,.ds-input:focus-visible{outline:none;border-bottom-width:3px;padding-bottom:9px;} .ds-input[aria-invalid=true]{background:linear-gradient(var(--coral),var(--coral)) bottom/100% 4px no-repeat;}"
+    },
+    {
+      "name": "Tique",
+      "kind": "card",
+      "refersTo": "slip",
+      "description": "El papel térmico con zigzag: el contenedor de todo el contenido sobre la mesa.",
+      "html": "<div class=\"ds-table\"><div class=\"ds-slip\"><p class=\"ds-shop\">LA MUSA · CENA</p><p class=\"ds-meta\">19/12/2026 · MESA 4</p><hr class=\"ds-hr\"><p class=\"ds-ln\"><span>2 × CROQUETAS</span><span>14,00</span></p><p class=\"ds-ln\"><span>3 × MENÚ NAVIDAD</span><span>54,00</span></p><hr class=\"ds-hr\"><p class=\"ds-ln ds-tot\"><span>TOTAL</span><span>84,60 €</span></p></div></div>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-table{background:var(--noche);padding:40px;} .ds-slip{width:300px;background:var(--hueso);color:var(--noche);font:500 13.5px/1.55 var(--mono);letter-spacing:-.01em;font-variant-numeric:tabular-nums;padding:25px 22px 27px;transform:rotate(-1.5deg);filter:drop-shadow(0 24px 40px rgba(0,0,0,.55));-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/18px 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/18px 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 51% repeat-x;} .ds-slip p{margin:0;} .ds-shop{text-align:center;font-size:15px;letter-spacing:.06em;} .ds-meta{text-align:center;font-size:11.5px;color:var(--grafito80);} .ds-hr{border:0;border-top:1.5px dashed var(--grafito80);margin:12px 0;} .ds-ln{display:flex;justify-content:space-between;gap:16px;} .ds-tot{font-size:17px;}"
+    },
+    {
+      "name": "Sello",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Sello verde a −20° para cuentas cerradas o altas hechas.",
+      "html": "<div class=\"ds-paper\"><p class=\"ds-stamp\">Estáis en paz</p></div>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-paper{background:var(--hueso);padding:40px;display:grid;place-items:center;} .ds-stamp{margin:0;background:var(--verde);color:var(--noche);font:800 21px/1 var(--display);letter-spacing:-.01em;padding:9px 16px 10px;transform:rotate(-20deg);box-shadow:0 6px 14px rgba(12,12,13,.18);}"
+    },
+    {
+      "name": "Reparto",
+      "kind": "custom",
+      "refersTo": "shares",
+      "description": "Lo que pone cada uno; la fila de quien debe en coral.",
+      "html": "<ul class=\"ds-shares\"><li class=\"ds-owe\"><b class=\"ds-av\">T</b><span>Tú, le debes</span><span>28,20 €</span></li><li><b class=\"ds-av\">L</b><span>Laura</span><span>28,20 €</span></li><li><b class=\"ds-av\">M</b><span>Marcos</span><span>28,20 €</span></li></ul>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-shares{list-style:none;margin:0;padding:10px 12px;width:300px;background:var(--superficie);color:var(--noche);font:500 14px/1.55 var(--mono);font-variant-numeric:tabular-nums;} .ds-shares li{display:grid;grid-template-columns:28px 1fr auto;align-items:center;padding:5px 0;} .ds-shares li.ds-owe{background:var(--coral);margin:0 -12px;padding:5px 12px;} .ds-av{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--noche);color:var(--hueso);font:600 11px 'Geist',sans-serif;}"
+    },
+    {
+      "name": "Navegación",
+      "kind": "nav",
+      "description": "Cabecera: logo y enlaces en piedra sobre la mesa.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-wm\" href=\"#\">t<span class=\"ds-dl\">ı</span>que</a><nav class=\"ds-nav\"><a href=\"#\">Cómo va</a><a href=\"#\">Android</a><a href=\"#\">Preguntas</a></nav></header>",
+      "css": ":host{--hueso:#F4F3F0;--noche:#0C0C0D;--grafito:#1A1A1C;--grafito80:#464546;--piedra:#B3B0A8;--superficie:#E4E2DE;--azul:#8FA8FF;--verde:#5BD28E;--coral:#FF8A7A;--mono:'Geist Mono',ui-monospace,monospace;--display:'Bricolage Grotesque','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-top{display:flex;align-items:center;justify-content:space-between;padding:28px 32px;background:var(--noche);} .ds-wm{font:800 34px/1 var(--display);letter-spacing:-.04em;color:var(--hueso);text-decoration:none;} .ds-dl{position:relative;display:inline-block;} .ds-dl::before{content:'';position:absolute;top:.12em;left:.02em;width:.19em;height:.08em;background:var(--azul);transform:rotate(-20deg);} .ds-nav{display:flex;gap:28px;} .ds-nav a{color:var(--piedra);text-decoration:none;font:600 15px 'Geist',sans-serif;padding:10px 0;} .ds-nav a:hover{color:var(--hueso);} .ds-nav a:active{color:var(--hueso);} .ds-nav a:focus-visible,.ds-wm:focus-visible{outline:2px solid var(--azul);outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La mesa de los tiques",
+    "overview": "Tique se llama como un tique, así que la página es un montón de tiques de verdad sobre una mesa de noche, y el de delante ya está repartido entre amigos. El fondo es noche; encima caen tiras de papel térmico en hueso, con los bordes rasgados en zigzag, rayas discontinuas entre bloques y cada línea y cada importe en Geist Mono tabular. Lo poco que grita va en Bricolage Grotesque 800: los titulares, el «Estás dentro.» y los sellos.\n\nEl mundo rechaza la plantilla de su categoría: titular + maqueta de móvil + tarjetas de funciones. No hay tarjetas redondeadas, ni pasos numerados, ni etiquetas encima de los titulares. Las capturas reales de la app aparecen, pero dentro de un marco de móvil de grafito y siempre al lado de un tique en papel que cuenta lo mismo con letra de caja. El color de acento no decora: azul es la acción, verde es el sello de que las cuentas están hechas, coral es lo que debes.\n\nHasta el formulario es un tique: un tique en blanco con su cabecera de caja («LISTA DE ESPERA · SALE EL 22·12»), donde se elige el móvil, se escribe el correo sobre una raya y se pulsa «Apúntame». Al terminar se imprime un tique con el sello «Apuntado».",
+    "keyCharacteristics": [
+      "Fondo noche; todo el contenido explicativo vive en tiras de papel hueso con bordes rasgados.",
+      "Cifras y líneas de tique en Geist Mono 500 tabular, con coma decimal y € detrás.",
+      "Esquinas a cero en todo lo que es papel, botón o campo; las únicas curvas son el marco del móvil y los avatares.",
+      "Tres acentos que solo rellenan (azul, verde, coral) y siempre llevan noche encima.",
+      "Sellos verdes inclinados −20°, el mismo ángulo que la barra del logo.",
+      "Papeles girados unos grados, nunca alineados en rejilla de tarjetas."
+    ],
+    "rules": [
+      {
+        "name": "The Solo Relleno Rule",
+        "body": "Azul, verde y coral nunca son color de texto, borde de texto ni icono; cuando aparecen, son un fondo y lo que va encima es noche.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dos Tintas Rule",
+        "body": "Sobre la mesa el texto es hueso o piedra; sobre el papel es noche o grafito 80. No hay otra combinación de texto.",
+        "section": "colors"
+      },
+      {
+        "name": "The Letra de Caja Rule",
+        "body": "Toda cifra de dinero y toda línea de tique va en Geist Mono tabular, en mayúsculas cuando es texto de caja, con coma decimal y « €» detrás.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pocos Gritos Rule",
+        "body": "Bricolage 800 se reserva para titulares, el título de confirmación y los sellos; nunca para texto corrido, botones ni etiquetas.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sombra de Mesa Rule",
+        "body": "Solo proyecta sombra lo que está apoyado en la mesa (papel, móvil, sello, barra fija); los botones, chips y campos son planos.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Borde Rasgado Rule",
+        "body": "Un bloque de contenido sobre la mesa es un tique con zigzag arriba y abajo, nunca una tarjeta con esquinas redondeadas o con borde.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** poner el contenido explicativo en tiques de papel hueso (#F4F3F0) con borde rasgado de 9px sobre la mesa noche (#0C0C0D).",
+      "**Do** escribir cada importe en Geist Mono 500 tabular con coma decimal y « €» detrás (`28,20 €`).",
+      "**Do** usar azul (#8FA8FF) solo para la acción principal, el chip elegido, la barra fija y la barra del logo, con texto noche encima.",
+      "**Do** reservar el sello verde (#5BD28E) a −20° para cuentas cerradas o altas hechas («Repartido», «Estáis en paz», «Apuntado»).",
+      "**Do** marcar con coral (#FF8A7A) solo lo que se debe y los errores, siempre como relleno.",
+      "**Do** girar los papeles entre −8° y 6° y darles la sombra de mesa (`drop-shadow(0 24px 40px rgba(0,0,0,.55))`).",
+      "**Do** acompañar cada ejemplo con datos ficticios del pie «Ejemplo con datos inventados».",
+      "**Do** respetar `prefers-reduced-motion`: sin él, el montón cae una sola vez al cargar (0.9s, cubic-bezier(.16, 1, .3, 1)) y nada más se anima solo."
+    ],
+    "donts": [
+      "**Don't** usar azul, verde o coral como color de texto, de icono o de borde de texto.",
+      "**Don't** redondear papeles, botones, chips ni campos; las únicas curvas son el marco del móvil (38px) y los avatares.",
+      "**Don't** construir secciones con tarjetas de funciones, pasos numerados o etiquetas pequeñas encima de los titulares.",
+      "**Don't** usar Bricolage Grotesque fuera de titulares, el título de confirmación y los sellos.",
+      "**Don't** presentar capturas en una maqueta de móvil sola como héroe; el móvil siempre comparte escena con un tique.",
+      "**Don't** inventar usuarios, opiniones, cifras de uso ni testimonios en ningún papel.",
+      "**Don't** poner sombra a botones, chips o campos; solo a lo que está apoyado en la mesa."
+    ]
+  }
+}
