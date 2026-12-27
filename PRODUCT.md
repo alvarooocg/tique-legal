@@ -16,7 +16,7 @@ En esta web su tarea es entender qué es Tique en segundos y apuntarse a la list
 
 Tique es una app de gastos para iPhone y Android: haces una foto al tique, la IA lo lee (comercio, fecha, líneas, total) y tú confirmas. Los gastos se pueden repartir en grupos con amigos, y Tique lleva quién ha pagado qué y quién debe a quién, para saldar con un toque. También muestra el gasto por día, semana y mes, por categorías, y metas de ahorro.
 
-Esta web (`tiqueapp.vercel.app`) es la landing del lanzamiento (22 de diciembre de 2026) y aloja las páginas legales (`privacidad/`, `terminos/`) y la página de invitación a grupos (`unirse/`). El éxito ahora es: altas en la lista de espera y testers de Android.
+Esta web (`tiqueapp.vercel.app`) es la landing del lanzamiento (primero en iPhone, fecha sin anunciar: la web dice «muy pronto») y aloja las páginas legales (`privacidad/`, `terminos/`) y la página de invitación a grupos (`unirse/`). El éxito ahora es: altas en la lista de espera y testers de Android.
 
 ## Positioning
 
@@ -31,7 +31,7 @@ Pilares de mensaje: cero esfuerzo · cuentas claras, amistades intactas (el dife
 ## Operating Context
 
 - La mayoría de visitas llegan en móvil desde redes o desde un enlace en WhatsApp; la imagen para compartir (`assets/og.png`) importa.
-- Mientras `LAUNCHED = false` en `assets/landing.js`, la página muestra el formulario de lista de espera; el 22 de diciembre se cambia a los botones de las tiendas.
+- Mientras `LAUNCHED = false` en `assets/landing.js`, la página muestra el formulario de lista de espera; el día del lanzamiento se cambia al botón de la App Store (el de Google Play se oculta mientras no tenga URL).
 - `?movil=android` en la URL preselecciona Android para el reclutamiento de testers.
 
 ## Capabilities and Constraints

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tique · Tus gastos, claros como un tique</title>
-<meta name="description" content="Haz una foto al tique y Tique lo apunta por ti. Reparte con tus amigos y mira en qué se te va el dinero, sin conectar el banco. Sale el 22 de diciembre en iPhone y Android.">
+<meta name="description" content="Haz una foto al tique y Tique lo apunta por ti. Reparte con tus amigos y mira en qué se te va el dinero, sin conectar el banco. Sale muy pronto en iPhone.">
 <meta name="theme-color" content="#0C0C0D">
 <link rel="canonical" href="https://tiqueapp.vercel.app/">
 <meta property="og:type" content="website">
@@ -89,7 +89,7 @@
     <div class="slip form-slip" id="apuntate">
       <div class="js-prelaunch">
         <form data-waitlist novalidate>
-          <p class="slip-head"><span>LISTA DE ESPERA</span><span>SALE EL 22·12</span></p>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
           <hr>
           <fieldset class="chips" aria-describedby="hero-platform-error">
             <legend>¿Qué móvil tienes?</legend>
@@ -100,7 +100,7 @@
           <p class="field-error" id="hero-platform-error" data-error="platform"></p>
 
           <label class="field-label" for="hero-email" data-email-label>Tu correo</label>
-          <p class="hint" id="hero-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba antes del 22.</p>
+          <p class="hint" id="hero-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba.</p>
           <input id="hero-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="tu@correo.com" aria-describedby="hero-email-hint hero-email-error">
           <p class="field-error" id="hero-email-error" data-error="email"></p>
           <button type="button" class="suggest" data-suggest hidden></button>
@@ -118,7 +118,7 @@
           <p class="form-status" role="status" aria-live="polite" data-status></p>
         </form>
         <div class="done" data-done hidden tabindex="-1">
-          <p class="slip-head"><span>LISTA DE ESPERA</span><span>SALE EL 22·12</span></p>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
           <hr>
           <p class="done-title">Estás dentro.</p>
           <p class="done-text" data-done-text></p>
@@ -260,7 +260,7 @@
           </button>
           <button class="tour-item" role="tab" id="tab-metas" aria-controls="screen-metas" aria-selected="false" tabindex="-1">
             <span class="tour-name">METAS DE AHORRO</span><span class="tour-n">04</span>
-            <span class="tour-desc"><span>Dices cuánto y para cuándo, y Tique te dice cuánto apartar cada semana.</span></span>
+            <span class="tour-desc"><span>Dices cuánto y para cuándo, y Tique puede apartar solo una cantidad cada semana o cada mes.</span></span>
             <span class="tour-progress" aria-hidden="true"></span>
           </button>
         </div>
@@ -270,7 +270,7 @@
           <img id="screen-gastos" role="tabpanel" aria-labelledby="tab-gastos" class="is-active" src="assets/capturas/app-gastos.webp" width="590" height="1200" loading="lazy" alt="Gastos de diciembre: 521,73 € en total, un 16 % menos que el mes pasado, con un gráfico por categorías">
           <img id="screen-grupo" role="tabpanel" aria-hidden="true" aria-labelledby="tab-grupo" src="assets/capturas/app-grupo.webp" width="590" height="1200" loading="lazy" alt="Grupo «Piso Lavapiés»: Telepizza, Canal de Isabel II, Ikea, Digi, Mercadona e Iberdrola, cada uno con quién pagó y tu parte">
           <img id="screen-deudas" role="tabpanel" aria-hidden="true" aria-labelledby="tab-deudas" src="assets/capturas/app-deudas.webp" width="590" height="1200" loading="lazy" alt="Deudas: balance total −11,67 €; le debes 15,16 € a Marcos y Laura te debe 3,49 €">
-          <img id="screen-metas" role="tabpanel" aria-hidden="true" aria-labelledby="tab-metas" src="assets/capturas/app-metas.webp" width="590" height="1200" loading="lazy" alt="Meta «Viaje a Lisboa»: 235 de 450 €, el 52 %; faltan 90 días y el ritmo sugerido es 16,72 € a la semana">
+          <img id="screen-metas" role="tabpanel" aria-hidden="true" aria-labelledby="tab-metas" src="assets/capturas/app-metas.webp" width="590" height="1200" loading="lazy" alt="Metas: 235 € ahorrados, 75 € este mes; la meta «Viaje a Lisboa» va por 235 de 450 €, el 52 %, y le quedan 78 días">
         </div>
       </figure>
     </div>
@@ -280,10 +280,10 @@
   <!-- Android -->
   <section class="android js-prelaunch" id="android" aria-labelledby="h-android">
     <div class="slip android-slip">
-      <p class="slip-head"><span>PRUEBA ANDROID</span><span>ANTES DEL 22·12</span></p>
+      <p class="slip-head"><span>PRUEBA ANDROID</span><span>GRATIS</span></p>
       <hr>
       <h2 id="h-android">¿Tienes Android? Pruébala antes que nadie.</h2>
-      <p>Buscamos gente que la use unos días antes del lanzamiento y nos diga qué le sobra y qué le falta. Solo necesitas el correo de tu cuenta de Google.</p>
+      <p>Tique sale primero en iPhone. Para llevarla a Android buscamos gente que la use unos días y nos diga qué le sobra y qué le falta. Solo necesitas el correo de tu cuenta de Google.</p>
       <a class="btn" href="#apuntate" data-platform="android">Quiero probarla en Android</a>
     </div>
   </section>
@@ -312,7 +312,7 @@
       </details>
       <details class="js-prelaunch">
         <summary>¿En qué consiste la prueba de Android?</summary>
-        <p>Te invitamos con el correo de tu cuenta de Google, instalas Tique desde Google Play antes del 22 y la usas unos días como cualquier app. Si algo falla o te sobra, nos lo cuentas.</p>
+        <p>Te invitamos con el correo de tu cuenta de Google, instalas Tique desde Google Play antes de que salga para todos y la usas unos días como cualquier app. Si algo falla o te sobra, nos lo cuentas.</p>
       </details>
       <details>
         <summary>¿Qué pasa con mis datos?</summary>
@@ -320,7 +320,7 @@
       </details>
       <details>
         <summary>¿Cuándo sale?</summary>
-        <p>El 22 de diciembre en iPhone y Android. Si tienes Android y te apuntas, puedes probarla antes.</p>
+        <p>Muy pronto, primero en iPhone. Android llegará después: si tienes Android y te apuntas, puedes probarla antes que nadie.</p>
       </details>
     </div>
   </section>
@@ -331,7 +331,7 @@
     <div class="slip form-slip form-slip-end">
       <div class="js-prelaunch">
         <form data-waitlist novalidate>
-          <p class="slip-head"><span>LISTA DE ESPERA</span><span>SALE EL 22·12</span></p>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
           <hr>
           <fieldset class="chips" aria-describedby="end-platform-error">
             <legend>¿Qué móvil tienes?</legend>
@@ -342,7 +342,7 @@
           <p class="field-error" id="end-platform-error" data-error="platform"></p>
 
           <label class="field-label" for="end-email" data-email-label>Tu correo</label>
-          <p class="hint" id="end-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba antes del 22.</p>
+          <p class="hint" id="end-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba.</p>
           <input id="end-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="tu@correo.com" aria-describedby="end-email-hint end-email-error">
           <p class="field-error" id="end-email-error" data-error="email"></p>
           <button type="button" class="suggest" data-suggest hidden></button>
@@ -360,7 +360,7 @@
           <p class="form-status" role="status" aria-live="polite" data-status></p>
         </form>
         <div class="done" data-done hidden tabindex="-1">
-          <p class="slip-head"><span>LISTA DE ESPERA</span><span>SALE EL 22·12</span></p>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
           <hr>
           <p class="done-title">Estás dentro.</p>
           <p class="done-text" data-done-text></p>
@@ -397,7 +397,7 @@
   </div>
 </footer>
 
-<a class="dock js-prelaunch" href="#apuntate" data-dock hidden>Apúntate · sale el 22</a>
+<a class="dock js-prelaunch" href="#apuntate" data-dock hidden>Apúntate · sale muy pronto</a>
 
 <script src="assets/landing.js"></script>
 </body>

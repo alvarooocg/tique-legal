@@ -1,7 +1,8 @@
 // Landing de Tique: lista de espera hasta el lanzamiento y botones de tienda después.
 // Spec: Cont-App/docs/superpowers/specs/2026-12-14-landing-waitlist-design.md
 (function () {
-  // El 22 de diciembre: LAUNCHED = true y las dos URLs de las tiendas.
+  // El día del lanzamiento: LAUNCHED = true y la URL de la App Store. Sin URL de
+  // Google Play, el botón de Android no se enseña.
   var LAUNCHED = false;
   var STORE_IOS = '';
   var STORE_ANDROID = '';
@@ -12,7 +13,7 @@
   var SUPABASE_KEY = 'sb_publishable_I_WXbDU3nAsXyDiLX4xDNA_BwJ5rHkr';
 
   var SHARE_TEXT = 'Mira esto: haces una foto al tique y Tique reparte las cuentas con tus amigos. ' +
-    'Sale el 22 de diciembre: https://tiqueapp.vercel.app/?utm_source=whatsapp&utm_medium=share&utm_campaign=lista';
+    'Sale muy pronto en iPhone: https://tiqueapp.vercel.app/?utm_source=whatsapp&utm_medium=share&utm_campaign=lista';
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduceMotion) document.documentElement.classList.add('js-anim');
@@ -22,7 +23,9 @@
     document.querySelectorAll('.js-prelaunch').forEach(function (el) { el.hidden = true; });
     document.querySelectorAll('.js-launched').forEach(function (el) { el.hidden = false; });
     document.querySelectorAll('[data-store="ios"]').forEach(function (a) { a.href = STORE_IOS; });
-    document.querySelectorAll('[data-store="android"]').forEach(function (a) { a.href = STORE_ANDROID; });
+    document.querySelectorAll('[data-store="android"]').forEach(function (a) {
+      if (STORE_ANDROID) a.href = STORE_ANDROID; else a.hidden = true;
+    });
     return;
   }
 
@@ -172,12 +175,12 @@
     function done(address, p) {
       var text = doneBox.querySelector('[data-done-text]');
       text.textContent = '';
-      var lead = isAndroid(p)
-        ? 'En unos días te escribimos a '
-        : 'Te escribimos el 22 de diciembre a ';
-      var tail = isAndroid(p)
-        ? ' con el enlace para probarla en Android. Y el 22, cuando salga en las tiendas.'
-        : ', cuando Tique esté en las tiendas.';
+      var lead = 'Te escribimos a ';
+      var tail = p === 'android'
+        ? ' cuando abramos la prueba de Android, con el enlace para instalarla.'
+        : p === 'ambas'
+          ? ' cuando Tique salga en iPhone y cuando abramos la prueba de Android.'
+          : ' cuando Tique esté en la App Store.';
       var b = document.createElement('b');
       b.textContent = address;
       text.append(lead, b, tail);
