@@ -4,62 +4,401 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tique · Tus gastos, claros como un tique</title>
-<meta name="description" content="Tique es una app para llevar la cuenta de tus gastos: escaneas un tique, lo registra por ti, lo repartes con tus amigos y ves en qué se te va el dinero.">
-<link rel="stylesheet" href="assets/tique.css">
+<meta name="description" content="Haz una foto al tique y Tique lo apunta por ti. Reparte con tus amigos y mira en qué se te va el dinero, sin conectar el banco. Sale muy pronto en iPhone.">
+<meta name="theme-color" content="#0C0C0D">
+<link rel="canonical" href="https://tiqueapp.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tique">
+<meta property="og:url" content="https://tiqueapp.vercel.app/">
+<meta property="og:title" content="Tique · Tus gastos, claros como un tique">
+<meta property="og:description" content="Haz una foto al tique. Las cuentas con tus amigos se llevan solas.">
+<meta property="og:image" content="https://tiqueapp.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/landing.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <span class="wordmark">t<span class="dotless">ı</span>que</span>
-  </div>
+<a class="skip" href="#apuntate">Ir al formulario</a>
+
+<header class="top">
+  <a class="wordmark" href="./" aria-label="Tique, inicio">t<span class="dotless">ı</span>que</a>
+  <nav aria-label="Secciones">
+    <a href="#como">Cómo va</a>
+    <a href="#dentro">La app</a>
+    <a href="#android" class="js-prelaunch">Android</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="top-cta js-prelaunch" href="#apuntate" data-top-cta>Apúntate</a>
+  </nav>
 </header>
 
-<main class="wrap home">
-  <div class="hero">
-    <h1>Tique</h1>
-    <p class="claim">Tus gastos, claros como un tique.</p>
-  </div>
+<main>
+  <!-- Portada: el montón de tiques y el tique en blanco que es el formulario -->
+  <section class="hero" aria-labelledby="titular">
+    <div class="hero-copy">
+      <h1 id="titular">Haz una foto al tique. Las cuentas con tus amigos se llevan solas.</h1>
+      <p class="lede">La IA lo lee, tú confirmas y Tique lo reparte. Sin conectar el banco.</p>
+    </div>
 
-  <p class="lead">Tique es una aplicación móvil para llevar la cuenta de tus gastos del día a día.
-  Haces una foto a un tique de la compra y la app extrae por ti el comercio, la fecha y lo que has
-  pagado, sin teclear nada. A partir de ahí sabes en qué se te va el dinero, repartes lo que hayas
-  pagado por otros y te pones metas de ahorro.</p>
+    <figure class="pile" aria-label="Ejemplo: el tique de una cena repartido entre tres amigos">
+      <div class="slip slip-back slip-luz" aria-hidden="true">
+        <p class="shop">IBERDROLA</p>
+        <p class="meta">FACTURA LUZ · NOVIEMBRE</p>
+        <hr>
+        <p class="ln"><span>CONSUMO 214 KWH</span><span>48,15</span></p>
+        <p class="ln"><span>POTENCIA</span><span>15,75</span></p>
+        <hr>
+        <p class="ln tot"><span>TOTAL</span><span>63,90 €</span></p>
+      </div>
+      <div class="slip slip-back slip-super" aria-hidden="true">
+        <p class="shop">SÚPER DEL BARRIO</p>
+        <p class="meta">14/12/2026 19:42</p>
+        <hr>
+        <p class="ln"><span>LECHE SEMI 6X1L</span><span>5,34</span></p>
+        <p class="ln"><span>PAN MOLDE INTEGRAL</span><span>1,65</span></p>
+        <p class="ln"><span>HUEVOS L 12U</span><span>2,95</span></p>
+        <p class="ln"><span>PECHUGA POLLO</span><span>6,20</span></p>
+        <p class="ln"><span>ACEITE OLIVA 1L</span><span>8,95</span></p>
+        <p class="ln"><span>CAFE MOLIDO</span><span>4,85</span></p>
+        <hr>
+        <p class="ln tot"><span>TOTAL</span><span>38,47 €</span></p>
+      </div>
+      <div class="slip slip-front">
+        <p class="shop">LA MUSA · CENA</p>
+        <p class="meta">19/12/2026 · MESA 4</p>
+        <hr>
+        <p class="ln"><span>2 × CROQUETAS</span><span>14,00</span></p>
+        <p class="ln"><span>3 × MENÚ NAVIDAD</span><span>54,00</span></p>
+        <p class="ln"><span>1 × VINO RIOJA</span><span>16,60</span></p>
+        <hr>
+        <p class="ln tot"><span>TOTAL</span><span>84,60 €</span></p>
+        <div class="paid-row"><p class="paid">Pagó Marcos</p><p class="stamp stamp-split" aria-hidden="true">Repartido</p></div>
+        <ul class="shares" aria-label="Lo que pone cada uno">
+          <li class="owe"><b class="av" aria-hidden="true">T</b><span>Tú, le debes</span><span>28,20 €</span></li>
+          <li><b class="av" aria-hidden="true">L</b><span>Laura</span><span>28,20 €</span></li>
+          <li><b class="av" aria-hidden="true">M</b><span>Marcos</span><span>28,20 €</span></li>
+        </ul>
+      </div>
+      <figcaption>Ejemplo con datos inventados</figcaption>
+    </figure>
 
-  <ul class="features">
-    <li>
-      <h2>Escanea el tique</h2>
-      <p>Una foto y listo: el comercio, la fecha y los importes se registran solos.</p>
-    </li>
-    <li>
-      <h2>Mira en qué gastas</h2>
-      <p>Tus gastos por día, semana y mes, repartidos por categorías.</p>
-    </li>
-    <li>
-      <h2>Reparte con amigos</h2>
-      <p>Divide una cuenta y lleva la cuenta de quién debe qué, sin discusiones.</p>
-    </li>
-    <li>
-      <h2>Ponte metas</h2>
-      <p>Fija un objetivo de ahorro y ve cuánto te falta para llegar.</p>
-    </li>
-    <li>
-      <h2>Lista de la compra</h2>
-      <p>Prepara la compra y compara precios de productos entre supermercados.</p>
-    </li>
-    <li>
-      <h2>Aprende por el camino</h2>
-      <p>Lecciones cortas sobre gasto y ahorro, mientras usas la app.</p>
-    </li>
-  </ul>
+    <div class="slip form-slip" id="apuntate">
+      <div class="js-prelaunch">
+        <form data-waitlist novalidate>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
+          <hr>
+          <fieldset class="chips" aria-describedby="hero-platform-error">
+            <legend>¿Qué móvil tienes?</legend>
+            <label><input type="radio" name="platform" value="ios"><span>iPhone</span></label>
+            <label><input type="radio" name="platform" value="android"><span>Android</span></label>
+            <label><input type="radio" name="platform" value="ambas"><span>Los dos</span></label>
+          </fieldset>
+          <p class="field-error" id="hero-platform-error" data-error="platform"></p>
 
-  <section class="legal-links">
-    <h2>Documentos legales</h2>
-    <p><a href="privacidad/">Política de privacidad</a> — qué datos trata Tique, con quién se
-    comparten y cómo ejercer tus derechos.</p>
-    <p><a href="terminos/">Términos de uso</a> — las condiciones de uso del servicio.</p>
-    <p class="contact">Responsable: Álvaro Criado García ·
-    <a href="mailto:acriadogarc@gmail.com">acriadogarc@gmail.com</a></p>
+          <label class="field-label" for="hero-email" data-email-label>Tu correo</label>
+          <p class="hint" id="hero-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba.</p>
+          <input id="hero-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="tu@correo.com" aria-describedby="hero-email-hint hero-email-error">
+          <p class="field-error" id="hero-email-error" data-error="email"></p>
+          <button type="button" class="suggest" data-suggest hidden></button>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" aria-describedby="hero-consent-error">
+            <span>Acepto que Tique guarde mi correo para avisarme del lanzamiento y, si tengo Android, invitarme a la prueba. <a href="privacidad/#lista-de-espera">Privacidad</a>.</span>
+          </label>
+          <p class="field-error" id="hero-consent-error" data-error="consent"></p>
+
+          <div class="submit-row">
+            <button class="btn" type="submit">Apúntame</button>
+            <p class="fine">GRATIS<br>SIN BANCO</p>
+          </div>
+          <p class="form-status" role="status" aria-live="polite" data-status></p>
+        </form>
+        <div class="done" data-done hidden tabindex="-1">
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
+          <hr>
+          <p class="done-title">Estás dentro.</p>
+          <p class="done-text" data-done-text></p>
+          <hr>
+          <a class="btn btn-share" data-share href="#" target="_blank" rel="noopener">Pásaselo a tu piso por WhatsApp</a>
+          <p class="again"><button type="button" class="linkish" data-again>¿Correo mal escrito? Apúntate otra vez</button></p>
+          <p class="stamp stamp-done" aria-hidden="true">Apuntado</p>
+        </div>
+      </div>
+      <div class="stores js-launched" hidden>
+        <p class="slip-head"><span>YA EN LAS TIENDAS</span><span>GRATIS</span></p>
+        <hr>
+        <a class="btn" data-store="ios" href="#">Descargar en App Store</a>
+        <a class="btn btn-quiet" data-store="android" href="#">Descargar en Google Play</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Una foto y está apuntado -->
+  <section class="scan" id="como" aria-labelledby="h-scan">
+    <div class="scan-copy">
+      <h2 id="h-scan">Una foto y está apuntado</h2>
+      <p>La IA lee el comercio, la fecha y cada línea del tique. Tú solo confirmas. Sin teclear importes y sin conectar el banco.</p>
+    </div>
+    <div class="scan-stage">
+      <div class="slip slip-paper" aria-hidden="true" data-scan>
+        <span class="scan-beam"></span>
+        <p class="shop">SÚPER DEL BARRIO</p>
+        <p class="meta">ALIMENTACIÓN DEL BARRIO S.L.<br>14/12/2026 19:42</p>
+        <hr>
+        <p class="ln"><span>LECHE SEMI 6X1L</span><span>5,34</span></p>
+        <p class="ln"><span>PAN MOLDE INTEGRAL</span><span>1,65</span></p>
+        <p class="ln"><span>HUEVOS L 12U</span><span>2,95</span></p>
+        <p class="ln"><span>PECHUGA POLLO</span><span>6,20</span></p>
+        <p class="ln"><span>TOMATE RAMA</span><span>2,18</span></p>
+        <p class="ln"><span>YOGUR GRIEGO X6</span><span>2,40</span></p>
+        <p class="ln"><span>CAFE MOLIDO</span><span>4,85</span></p>
+        <p class="ln"><span>ACEITE OLIVA 1L</span><span>8,95</span></p>
+        <p class="ln"><span>PLATANO</span><span>2,10</span></p>
+        <p class="ln"><span>ARROZ REDONDO</span><span>1,85</span></p>
+        <hr>
+        <p class="ln tot"><span>TOTAL</span><span>38,47 €</span></p>
+      </div>
+      <figure class="phone phone-scan">
+        <img src="assets/capturas/escaneo.webp" width="590" height="1200" loading="lazy" alt="Tique, pantalla «Revisar tique»: la IA ha leído 10 de 10 líneas del Súper del Barrio, con fecha 14 de diciembre, total 38,47 € y categoría Comida ya elegida">
+      </figure>
+      <p class="leader">La IA leyó <span data-count-lines>10</span> de 10 líneas</p>
+      <p class="example">Ejemplo con datos inventados</p>
+    </div>
+  </section>
+
+  <!-- Estáis en paz -->
+  <section class="peace" aria-labelledby="h-peace">
+    <div class="peace-copy">
+      <h2 id="h-peace">«Estáis en paz»</h2>
+      <p>Crea un grupo para el piso, el viaje o la cena. Tique lleva quién ha pagado qué y quién debe a quién, y saldáis con un toque. Se acabó el «luego te hago un Bizum».</p>
+    </div>
+    <div class="peace-row">
+      <ol class="peace-phones">
+        <li>
+          <figure class="phone">
+            <img src="assets/capturas/saldar.webp" width="590" height="1200" loading="lazy" alt="Balance con Marcos: le debes 15,16 €, con la lista de gastos que lo explica y el botón «Saldar con @marcos_tique»">
+          </figure>
+          <p class="step-cap">Le debes 15,16 € a Marcos</p>
+        </li>
+        <li>
+          <figure class="phone">
+            <img src="assets/capturas/saldar-hoja.webp" width="590" height="1200" loading="lazy" alt="Confirmación: se marcarán 5 gastos como saldados para los dos y el balance volverá a cero">
+          </figure>
+          <p class="step-cap">Un toque en «Saldar»</p>
+        </li>
+      </ol>
+      <div class="peace-end">
+        <div class="slip slip-zero" data-peace>
+          <p class="meta">BALANCE CON MARCOS</p>
+          <hr>
+          <p class="ln owe-line"><span>ANTES</span><span>−15,16 €</span></p>
+          <p class="zero" data-countdown data-from="-15.16">0,00 €</p>
+          <div class="stamp-slot"><p class="stamp stamp-peace">Estáis en paz</p></div>
+        </div>
+        <p class="step-cap">Los dos lo veis a cero</p>
+      </div>
+    </div>
+    <p class="example">Ejemplo con datos inventados</p>
+  </section>
+
+  <!-- Mira en qué se te va -->
+  <section class="month" aria-labelledby="h-month">
+    <div class="month-copy">
+      <h2 id="h-month">Mira en qué se te va</h2>
+      <p>Tus gastos por día, semana y mes, por categorías. Y metas de ahorro para ver cuánto te falta. Sin juzgar a nadie por gastar.</p>
+    </div>
+    <div class="month-slip-wrap">
+      <div class="slip month-slip" data-month>
+        <p class="shop">TU MES EN TIQUE</p>
+        <p class="meta">DICIEMBRE 2026</p>
+        <hr>
+        <ul class="month-lines" aria-label="Gasto de diciembre por categorías">
+          <li style="--share:1.000"><span>COMIDA</span><span>260,06</span><i aria-hidden="true"></i></li>
+          <li style="--share:0.333"><span>COMPRAS</span><span>86,85</span><i aria-hidden="true"></i></li>
+          <li style="--share:0.223"><span>HOGAR</span><span>57,69</span><i aria-hidden="true"></i></li>
+          <li style="--share:0.173"><span>OCIO</span><span>44,99</span><i aria-hidden="true"></i></li>
+          <li style="--share:0.149"><span>SALUD</span><span>38,74</span><i aria-hidden="true"></i></li>
+          <li style="--share:0.129"><span>TRANSPORTE</span><span>33,40</span><i aria-hidden="true"></i></li>
+        </ul>
+        <hr>
+        <p class="ln tot"><span>TOTAL</span><span class="big" data-countup="521.73">521,73 €</span></p>
+        <p class="meta month-foot">UN 16 % MENOS QUE NOVIEMBRE</p>
+      </div>
+      <p class="example">Ejemplo con datos inventados</p>
+    </div>
+  </section>
+
+  <!-- Por dentro: la app pantalla a pantalla -->
+  <section class="tour" id="dentro" aria-labelledby="h-tour">
+    <div class="tour-copy">
+      <h2 id="h-tour">Por dentro</h2>
+      <p>Cuatro pantallas para todo lo demás. Pulsa una línea del tique para verla.</p>
+    </div>
+    <div class="tour-stage" data-tour>
+      <div class="slip tour-slip">
+        <p class="slip-head"><span>LO QUE HAY DENTRO</span><span>4 PANTALLAS</span></p>
+        <hr>
+        <div class="tour-list" role="tablist" aria-label="Pantallas de la app">
+          <button class="tour-item" role="tab" id="tab-gastos" aria-controls="screen-gastos" aria-selected="true">
+            <span class="tour-name">GASTOS DEL MES</span><span class="tour-n">01</span>
+            <span class="tour-desc"><span>Día, semana o mes, con el total y lo que va a cada categoría. Si gastas menos que el mes pasado, te lo dice.</span></span>
+            <span class="tour-progress" aria-hidden="true"></span>
+          </button>
+          <button class="tour-item" role="tab" id="tab-grupo" aria-controls="screen-grupo" aria-selected="false" tabindex="-1">
+            <span class="tour-name">GRUPOS</span><span class="tour-n">02</span>
+            <span class="tour-desc"><span>Cada gasto del piso con quién lo pagó y tu parte. Invitas con un enlace y todos veis lo mismo.</span></span>
+            <span class="tour-progress" aria-hidden="true"></span>
+          </button>
+          <button class="tour-item" role="tab" id="tab-deudas" aria-controls="screen-deudas" aria-selected="false" tabindex="-1">
+            <span class="tour-name">DEUDAS</span><span class="tour-n">03</span>
+            <span class="tour-desc"><span>Lo que te deben y lo que debes, persona a persona, sumando todos los grupos.</span></span>
+            <span class="tour-progress" aria-hidden="true"></span>
+          </button>
+          <button class="tour-item" role="tab" id="tab-metas" aria-controls="screen-metas" aria-selected="false" tabindex="-1">
+            <span class="tour-name">METAS DE AHORRO</span><span class="tour-n">04</span>
+            <span class="tour-desc"><span>Dices cuánto y para cuándo, y Tique puede apartar solo una cantidad cada semana o cada mes.</span></span>
+            <span class="tour-progress" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <figure class="phone tour-phone">
+        <div class="tour-screens">
+          <img id="screen-gastos" role="tabpanel" aria-labelledby="tab-gastos" class="is-active" src="assets/capturas/app-gastos.webp" width="590" height="1200" loading="lazy" alt="Gastos de diciembre: 521,73 € en total, un 16 % menos que el mes pasado, con un gráfico por categorías">
+          <img id="screen-grupo" role="tabpanel" aria-hidden="true" aria-labelledby="tab-grupo" src="assets/capturas/app-grupo.webp" width="590" height="1200" loading="lazy" alt="Grupo «Piso Lavapiés»: Telepizza, Canal de Isabel II, Ikea, Digi, Mercadona e Iberdrola, cada uno con quién pagó y tu parte">
+          <img id="screen-deudas" role="tabpanel" aria-hidden="true" aria-labelledby="tab-deudas" src="assets/capturas/app-deudas.webp" width="590" height="1200" loading="lazy" alt="Deudas: balance total −11,67 €; le debes 15,16 € a Marcos y Laura te debe 3,49 €">
+          <img id="screen-metas" role="tabpanel" aria-hidden="true" aria-labelledby="tab-metas" src="assets/capturas/app-metas.webp" width="590" height="1200" loading="lazy" alt="Metas: 235 € ahorrados, 75 € este mes; la meta «Viaje a Lisboa» va por 235 de 450 €, el 52 %, y le quedan 78 días">
+        </div>
+      </figure>
+    </div>
+    <p class="example">Ejemplo con datos inventados</p>
+  </section>
+
+  <!-- Android -->
+  <section class="android js-prelaunch" id="android" aria-labelledby="h-android">
+    <div class="slip android-slip">
+      <p class="slip-head"><span>PRUEBA ANDROID</span><span>GRATIS</span></p>
+      <hr>
+      <h2 id="h-android">¿Tienes Android? Pruébala antes que nadie.</h2>
+      <p>Tique sale primero en iPhone. Para llevarla a Android buscamos gente que la use unos días y nos diga qué le sobra y qué le falta. Solo necesitas el correo de tu cuenta de Google.</p>
+      <a class="btn" href="#apuntate" data-platform="android">Quiero probarla en Android</a>
+    </div>
+  </section>
+
+  <!-- Preguntas: la letra pequeña del tique -->
+  <section class="faq" id="preguntas" aria-labelledby="h-faq">
+    <h2 id="h-faq">La letra pequeña</h2>
+    <div class="slip faq-slip">
+      <p class="slip-head"><span>PREGUNTAS</span><span>SIN ASTERISCOS</span></p>
+      <hr>
+      <details>
+        <summary>¿Tengo que conectar mi banco?</summary>
+        <p>No. Tique no pide acceso a tu banco. Los gastos entran con una foto del tique o a mano.</p>
+      </details>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. Tique es gratis y se mantiene con anuncios discretos.</p>
+      </details>
+      <details>
+        <summary>¿Mis amigos también necesitan Tique?</summary>
+        <p>Para compartir un grupo, sí. Les mandas una invitación con un enlace y entran en un momento.</p>
+      </details>
+      <details>
+        <summary>¿Y si la IA lee algo mal?</summary>
+        <p>Antes de guardar ves todo lo que ha leído: comercio, fecha, líneas y total. Cambias lo que haga falta y listo. También puedes apuntar un gasto a mano.</p>
+      </details>
+      <details class="js-prelaunch">
+        <summary>¿En qué consiste la prueba de Android?</summary>
+        <p>Te invitamos con el correo de tu cuenta de Google, instalas Tique desde Google Play antes de que salga para todos y la usas unos días como cualquier app. Si algo falla o te sobra, nos lo cuentas.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>Tus gastos son tuyos: solo los ves tú y las personas con las que compartes un grupo. No vendemos datos. Todo está en la <a href="privacidad/">política de privacidad</a>.</p>
+      </details>
+      <details>
+        <summary>¿Cuándo sale?</summary>
+        <p>Muy pronto, primero en iPhone. Android llegará después: si tienes Android y te apuntas, puedes probarla antes que nadie.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Cierre: el formulario otra vez, sin volver arriba -->
+  <section class="close" aria-labelledby="h-close">
+    <h2 id="h-close">Cuentas claras, amistades intactas.</h2>
+    <div class="slip form-slip form-slip-end">
+      <div class="js-prelaunch">
+        <form data-waitlist novalidate>
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
+          <hr>
+          <fieldset class="chips" aria-describedby="end-platform-error">
+            <legend>¿Qué móvil tienes?</legend>
+            <label><input type="radio" name="platform" value="ios"><span>iPhone</span></label>
+            <label><input type="radio" name="platform" value="android"><span>Android</span></label>
+            <label><input type="radio" name="platform" value="ambas"><span>Los dos</span></label>
+          </fieldset>
+          <p class="field-error" id="end-platform-error" data-error="platform"></p>
+
+          <label class="field-label" for="end-email" data-email-label>Tu correo</label>
+          <p class="hint" id="end-email-hint" data-android-hint hidden>Pon el de tu cuenta de Google: Google Play lo necesita para darte acceso a la prueba.</p>
+          <input id="end-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="tu@correo.com" aria-describedby="end-email-hint end-email-error">
+          <p class="field-error" id="end-email-error" data-error="email"></p>
+          <button type="button" class="suggest" data-suggest hidden></button>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" aria-describedby="end-consent-error">
+            <span>Acepto que Tique guarde mi correo para avisarme del lanzamiento y, si tengo Android, invitarme a la prueba. <a href="privacidad/#lista-de-espera">Privacidad</a>.</span>
+          </label>
+          <p class="field-error" id="end-consent-error" data-error="consent"></p>
+
+          <div class="submit-row">
+            <button class="btn" type="submit">Apúntame</button>
+            <p class="fine">GRATIS<br>SIN BANCO</p>
+          </div>
+          <p class="form-status" role="status" aria-live="polite" data-status></p>
+        </form>
+        <div class="done" data-done hidden tabindex="-1">
+          <p class="slip-head"><span>LISTA DE ESPERA</span><span>MUY PRONTO</span></p>
+          <hr>
+          <p class="done-title">Estás dentro.</p>
+          <p class="done-text" data-done-text></p>
+          <hr>
+          <a class="btn btn-share" data-share href="#" target="_blank" rel="noopener">Pásaselo a tu piso por WhatsApp</a>
+          <p class="again"><button type="button" class="linkish" data-again>¿Correo mal escrito? Apúntate otra vez</button></p>
+          <p class="stamp stamp-done" aria-hidden="true">Apuntado</p>
+        </div>
+      </div>
+      <div class="stores js-launched" hidden>
+        <p class="slip-head"><span>YA EN LAS TIENDAS</span><span>GRATIS</span></p>
+        <hr>
+        <a class="btn" data-store="ios" href="#">Descargar en App Store</a>
+        <a class="btn btn-quiet" data-store="android" href="#">Descargar en Google Play</a>
+      </div>
+    </div>
   </section>
 </main>
+
+<footer class="foot">
+  <div class="foot-paper">
+    <p class="foot-total"><span>TOTAL A PAGAR</span><span>0,00 €</span></p>
+    <p class="foot-thanks">GRACIAS POR SU VISITA</p>
+    <div class="barcode" aria-hidden="true"></div>
+    <div class="foot-row">
+      <span class="wordmark wordmark-small">t<span class="dotless">ı</span>que</span>
+      <nav aria-label="Documentos legales">
+        <a href="privacidad/">Política de privacidad</a>
+        <a href="terminos/">Términos de uso</a>
+      </nav>
+    </div>
+    <p class="contact">Responsable: Álvaro Criado García · <a href="mailto:acriadogarc@gmail.com">acriadogarc@gmail.com</a></p>
+    <p class="foot-legal">Tique · 2026</p>
+  </div>
+</footer>
+
+<a class="dock js-prelaunch" href="#apuntate" data-dock hidden>Apúntate · sale muy pronto</a>
+
+<script src="assets/landing.js"></script>
 </body>
 </html>

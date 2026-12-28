@@ -1,1 +1,4 @@
 .DS_Store
+
+# Herramientas locales del agente (no se publican)
+.claude/
