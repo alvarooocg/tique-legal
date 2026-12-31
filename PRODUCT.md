@@ -16,7 +16,7 @@ En esta web su tarea es entender qué es Tique en segundos y apuntarse a la list
 
 Tique es una app de gastos para iPhone y Android: haces una foto al tique, la IA lo lee (comercio, fecha, líneas, total) y tú confirmas. Los gastos se pueden repartir en grupos con amigos, y Tique lleva quién ha pagado qué y quién debe a quién, para saldar con un toque. También muestra el gasto por día, semana y mes, por categorías, y metas de ahorro.
 
-Esta web (`tiqueapp.vercel.app`) es la landing del lanzamiento (primero en iPhone, fecha sin anunciar: la web dice «muy pronto») y aloja las páginas legales (`privacidad/`, `terminos/`) y la página de invitación a grupos (`unirse/`). El éxito ahora es: altas en la lista de espera y testers de Android.
+Esta web (`tique-app.com`) es la landing del lanzamiento (primero en iPhone, fecha sin anunciar: la web dice «muy pronto») y aloja las páginas legales (`privacidad/`, `terminos/`) y la página de invitación a grupos (`unirse/`). El éxito ahora es: altas en la lista de espera y testers de Android.
 
 ## Positioning
 

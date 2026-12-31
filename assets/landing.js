@@ -13,7 +13,7 @@
   var SUPABASE_KEY = 'sb_publishable_I_WXbDU3nAsXyDiLX4xDNA_BwJ5rHkr';
 
   var SHARE_TEXT = 'Mira esto: haces una foto al tique y Tique reparte las cuentas con tus amigos. ' +
-    'Sale muy pronto en iPhone: https://tiqueapp.vercel.app/?utm_source=whatsapp&utm_medium=share&utm_campaign=lista';
+    'Sale muy pronto en iPhone: https://tique-app.com/?utm_source=whatsapp&utm_medium=share&utm_campaign=lista';
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduceMotion) document.documentElement.classList.add('js-anim');

@@ -7,7 +7,7 @@ related_targets: []
 
 # Surface brief: landing (index.html)
 
-Scope: the public landing at tiqueapp.vercel.app (prelaunch waitlist + Android testers; on 22 Dec the same page swaps the form for store buttons). Mode: Persuade. Audience and product truth: PRODUCT.md. Brand is fixed (logo, colors, fonts); only composition, hierarchy, imagery and details change.
+Scope: the public landing at tique-app.com (prelaunch waitlist + Android testers; on 22 Dec the same page swaps the form for store buttons). Mode: Persuade. Audience and product truth: PRODUCT.md. Brand is fixed (logo, colors, fonts); only composition, hierarchy, imagery and details change.
 
 Job: understand Tique in seconds on a phone and join the list; Android visitors give their Google email for the closed test.
 Proof on hand: real app captures from the fictional demo account (Piso Lavapiés), the fictional receipt «Súper del Barrio», the demo dinner «La Musa» 84,60 €. No users, reviews or numbers exist; none are invented.
